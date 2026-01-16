@@ -5,3 +5,4 @@
 - 2026-01-05: Looked over the recent diff and wrote down one small thing to double-check.
 - 2026-01-10: Scanned the README for stale links and flagged anything worth revisiting.
 - 2026-01-13: Took stock of what is done and what is still open in this repo.
+- 2026-01-16: Light session: read through the code paths I touched last time.
