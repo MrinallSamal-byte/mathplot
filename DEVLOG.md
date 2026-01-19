@@ -6,3 +6,4 @@
 - 2026-01-10: Scanned the README for stale links and flagged anything worth revisiting.
 - 2026-01-13: Took stock of what is done and what is still open in this repo.
 - 2026-01-16: Light session: read through the code paths I touched last time.
+- 2026-01-19: Looked through the recent changes once more before moving on.
