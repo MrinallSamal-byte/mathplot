@@ -9,3 +9,4 @@
 - 2026-01-19: Looked through the recent changes once more before moving on.
 - 2026-01-21: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-01-27: Read through the older notes and merged the duplicates.
+- 2026-01-30: Short review of the project's structure; nothing looked out of place.
