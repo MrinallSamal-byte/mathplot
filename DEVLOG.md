@@ -11,3 +11,4 @@
 - 2026-01-27: Read through the older notes and merged the duplicates.
 - 2026-01-30: Short review of the project's structure; nothing looked out of place.
 - 2026-02-04: Glanced over the configuration files and wrote down what each one does.
+- 2026-02-09: Short tidy-up of my personal notes for this repo.
